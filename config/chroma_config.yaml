@@ -1,0 +1,10 @@
+collection_name: "agent"
+persist_directory: "RAG/faiss_db"
+k: 5
+data_path: data
+md5_hex_store: "RAG/md5.text"
+chunk_size: 1000
+chunk_overlap: 200
+separators:
+  - "\n\n"
+  - "\n"
